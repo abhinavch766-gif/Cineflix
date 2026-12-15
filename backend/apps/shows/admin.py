@@ -1,0 +1,5 @@
+from django.contrib import admin
+from .models import Show, ShowSeat
+
+admin.site.register(Show)
+admin.site.register(ShowSeat)

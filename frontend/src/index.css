@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+@layer base {
+  body {
+    background-color: #0a0a0f;
+    color: #f4f4f5;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #e50914;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #272736;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f54;
+}
+
+.cinema-glass {
+  background: rgba(20, 20, 28, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.screen-arc {
+  background: linear-gradient(180deg, rgba(229, 9, 20, 0.45) 0%, rgba(229, 9, 20, 0.04) 100%);
+  border-top: 3px solid #e50914;
+  border-radius: 50% 50% 0 0 / 28px 28px 0 0;
+  box-shadow: 0 -10px 30px rgba(229, 9, 20, 0.25);
+}
